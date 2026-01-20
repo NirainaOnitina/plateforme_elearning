@@ -1,0 +1,131 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Plateforme E-learning</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Bootstrap CSS LOCAL -->
+    <link href="{% static 'bootstrap/css/bootstrap.min.css' %}" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .card-container {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            max-width: 900px;
+            margin: 50px auto;
+            overflow: hidden;
+        }
+
+        .logo-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .logo-section h1 {
+            font-size: 2rem;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        .logo-section p {
+            margin: 5px 0 0 0;
+            opacity: 0.9;
+            font-size: 1rem;
+        }
+
+        .content-section {
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .feature {
+            margin: 20px 0;
+        }
+
+        .feature h4 {
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .feature p {
+            color: #555;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+            font-weight: 500;
+            transition: transform 0.2s, box-shadow 0.2s;
+            margin-top: 20px;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #764ba2;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark" style="background: #333;">
+  <div class="container">
+    <a class="navbar-brand" href="#">E-Learning</a>
+    <div>
+      <a href="{% url 'login' %}" class="btn btn-outline-light">Déconnexion</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Card principale -->
+<div class="card-container">
+    <div class="logo-section">
+        <h1>📚 E-Learning</h1>
+        <p>Bienvenue sur votre espace étudiant</p>
+    </div>
+    <div class="content-section">
+        <h2>Votre apprentissage commence ici</h2>
+        <p>Explorez nos cours, suivez votre progression et découvrez nos formateurs experts.</p>
+
+        <!-- Features / sections attractives -->
+        <div class="row mt-4">
+            <div class="col-md-4 feature">
+                <h4>Cours interactifs</h4>
+                <p>Des leçons claires et structurées avec exercices pratiques.</p>
+            </div>
+            <div class="col-md-4 feature">
+                <h4>Suivi personnalisé</h4>
+                <p>Visualisez votre progression et atteignez vos objectifs.</p>
+            </div>
+            <div class="col-md-4 feature">
+                <h4>Formateurs experts</h4>
+                <p>Apprenez avec des professionnels passionnés.</p>
+            </div>
+        </div>
+
+        <a href="#" class="btn btn-primary">Découvrir les cours</a>
+    </div>
+</div>
+
+<!-- Bootstrap JS LOCAL -->
+<script src="{% static 'bootstrap/js/bootstrap.bundle.min.js' %}"></script>
+</body>
+</html>
